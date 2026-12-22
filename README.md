@@ -1,4 +1,4 @@
-# 🖥️ DevOps Workstation Setup
+# DevOps Workstation Setup
 
 <p align="center">
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 📖 Overview
+## Overview
 
 A properly configured workstation is the foundation of every successful DevOps engineer.
 
@@ -24,7 +24,7 @@ The objective is to build a professional development environment capable of supp
 
 ---
 
-# 🛠️ Tools Verified
+# Tools Verified
 
 | Tool | Purpose | Status |
 |------|---------|--------|
@@ -36,7 +36,7 @@ The objective is to build a professional development environment capable of supp
 
 ---
 
-# 🔍 Version Verification
+# Version Verification
 
 The following commands were used to verify each installation.
 
@@ -110,9 +110,9 @@ Example Output
 
 ---
 
-# 🚀 How These Tools Contribute to DevOps
+# How These Tools Contribute to DevOps
 
-## 🌿 Git — Source Control Management
+## Git — Source Control Management
 
 ### DevOps Role
 
@@ -126,7 +126,7 @@ It also enables Infrastructure as Code (IaC) repositories to trigger automated C
 
 ---
 
-## ☁️ Azure CLI — Cloud Automation
+## Azure CLI — Cloud Automation
 
 ### DevOps Role
 
@@ -140,7 +140,7 @@ Engineers can provision, manage, monitor, and audit Azure resources directly fro
 
 ---
 
-## 🐳 Docker — Containerization
+## Docker — Containerization
 
 ### DevOps Role
 
@@ -154,7 +154,7 @@ This eliminates the classic "works on my machine" problem.
 
 ---
 
-## 🏗️ Terraform — Infrastructure as Code
+## Terraform — Infrastructure as Code
 
 ### DevOps Role
 
@@ -168,7 +168,7 @@ Infrastructure becomes version-controlled, repeatable, and easily reproducible, 
 
 ---
 
-## 💻 Visual Studio Code — Development Workspace
+## Visual Studio Code — Development Workspace
 
 ### DevOps Role
 
@@ -189,7 +189,7 @@ This creates a streamlined development experience for building and managing clou
 
 ---
 
-# 🎯 DevOps Workflow
+# DevOps Workflow
 
 ```text
                 Write Code
@@ -217,7 +217,7 @@ This creates a streamlined development experience for building and managing clou
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 devops-workstation/
@@ -233,7 +233,7 @@ devops-workstation/
 
 ---
 
-# 🎯 Key Skills 
+# Key Skills 
 
 - Git Version Control
 - Cloud CLI Administration
@@ -246,7 +246,7 @@ devops-workstation/
 
 ---
 
-# 📚 Technologies
+# Technologies
 
 - Git
 - Azure CLI
@@ -257,11 +257,11 @@ devops-workstation/
 
 ---
 
-# 👩‍💻 Author
+# Author
 
 **Rahimah Sulayman**
 
-Cloud Engineer | DevOps Engineer | Microsoft Azure
+Cloud | DevOps Engineer | Data Analyst
 
 GitHub: https://github.com/rahimahisah17
 
